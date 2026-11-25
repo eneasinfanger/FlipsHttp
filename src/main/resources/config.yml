@@ -1,0 +1,23 @@
+# Address to listen on. Keep 127.0.0.1 when a reverse proxy runs on the same machine (see README.md).
+# Anything else exposes the server without TLS.
+bind-address: 127.0.0.1
+port: 8080
+
+# Maximum size of a request body in bytes.
+max-body-bytes: 1048576
+# Maximum time in seconds to receive a complete request / to send a response.
+request-timeout-seconds: 10
+response-timeout-seconds: 30
+# Maximum number of open connections and of requests handled at the same time.
+max-connections: 256
+max-concurrent-requests: 64
+
+# Maximum number of requests per client IP and window.
+rate-limit:
+  requests: 120
+  window-seconds: 60
+
+# Addresses of reverse proxies whose X-Forwarded-For header is trusted to find the client IP.
+trusted-proxies:
+  - 127.0.0.1
+  - '::1'
