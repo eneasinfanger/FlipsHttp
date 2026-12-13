@@ -1,4 +1,4 @@
 name: FlipsHttp
 version: '1.0-SNAPSHOT'
 main: ch.eneas.flips.http.FlipsHttpPlugin
-api-version: '1.21.10'
+api-version: '26.3'
