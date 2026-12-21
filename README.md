@@ -8,8 +8,24 @@ This file is copied to the plugin folder on every start. Edit `config.yml`, not 
 
 ## Using it from a plugin
 
-Add FlipsHttp with `provided` scope, declare `depend: [FlipsHttp]` in your `plugin.yml` and get the service from
-Bukkit's `ServicesManager`:
+Add FlipsHttp with `provided` scope (available through [JitPack](https://jitpack.io/#eneasinfanger/FlipsHttp)),
+declare `depend: [FlipsHttp]` in your `plugin.yml` and get the service from Bukkit's `ServicesManager`:
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.eneasinfanger</groupId>
+    <artifactId>FlipsHttp</artifactId>
+    <version>${flipshttp.version}</version>
+    <scope>provided</scope>
+</dependency>
+```
 
 ```java
 HttpService http = Bukkit.getServicesManager().load(HttpService.class);
