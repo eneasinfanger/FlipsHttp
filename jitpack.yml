@@ -1,5 +1,5 @@
 jdk:
-  - openjdk21
+  - openjdk25
 install:
   - chmod +x ./mvnw
   - ./mvnw -B clean install -DskipTests
