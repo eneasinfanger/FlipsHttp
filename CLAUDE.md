@@ -1,6 +1,6 @@
 # FlipsHttp
 
-A Java library plugin: one shared HTTP server on the JDK's `com.sun.net.httpserver` with virtual threads. Other plugins register routes through `HttpService` (Bukkit `ServicesManager`, `provided` scope, `depend: [FlipsHttp]`). `src/main/resources/README.md` is the user-facing doc and is copied to the data folder on every start. It includes the reverse proxy guide, so keep it in sync with behaviour changes. Resource filtering is on: no `${...}` or paired `@` in it.
+A Java library plugin: one shared HTTP server on the JDK's `com.sun.net.httpserver` with virtual threads. Other plugins register routes through `HttpService` (Bukkit `ServicesManager`, `provided` scope, `depend: [FlipsHttp]`). `README.md` is the user-facing doc, linked from `config.yml` and the TLS warning. It includes the reverse proxy guide, so keep it in sync with behaviour changes.
 
 ## Structure
 

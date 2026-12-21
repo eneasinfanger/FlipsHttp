@@ -32,10 +32,9 @@ public class HttpServerService implements HttpService, Service, Listener {
     @Override
     public void startup() {
         plugin.saveDefaultConfig();
-        plugin.saveResource("README.md", true);
         HttpConfig config = HttpConfig.from(plugin.getConfig());
         if (!config.isLoopback()) {
-            logger.warn("Listening on {} without TLS. Put a reverse proxy in front, see README.md.", config.bindAddress());
+            logger.warn("Listening on {} without TLS. Put a reverse proxy in front, see https://github.com/eneasinfanger/FlipsHttp/blob/master/README.md", config.bindAddress());
         }
         try {
             server = new WebServer(config, router, logger);

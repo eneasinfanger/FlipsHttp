@@ -1,4 +1,4 @@
-# Address to listen on. Keep 127.0.0.1 when a reverse proxy runs on the same machine (see README.md).
+# Address to listen on. Keep 127.0.0.1 when a reverse proxy runs on the same machine (see https://github.com/eneasinfanger/FlipsHttp/blob/master/README.md).
 # Anything else exposes the server without TLS.
 bind-address: 127.0.0.1
 port: 8080
