@@ -32,7 +32,7 @@ jobs:
         run: |
           JAR=$(ls target/*.jar | grep -v '^target/original-' | head -n 1)
           NAME="FlipsHttp-${TAG}.jar"
-          cp "$JAR" "target/$NAME"
+          [ "$JAR" = "target/$NAME" ] || cp "$JAR" "target/$NAME"
           gh release create "$TAG" "target/$NAME" \
             --title "$TAG" \
             --notes "$(git log -1 --format=%s)"
